@@ -1,4 +1,3 @@
-
 A decentralized autonomous organization providing comprehensive insurance coverage for digital art collectors and NFT owners on the Stacks blockchain.
 
 ## Overview
